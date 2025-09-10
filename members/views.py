@@ -1,0 +1,10 @@
+#from django.shortcuts import render
+from django.http import HttpResponse
+from django.template import loader  # Import the template loader
+
+def member(request):
+    template = loader.get_template('myfirst.html')  # Load the template
+    return HttpResponse(template.render())
+
+
+# Create your views here.
